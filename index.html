@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Dashboard</h1>
+
+        <p>Interactive Dashboard using Vanilla JavaScript</p>
+
+        <!-- Total Students -->
+        <div class="stats-card">
+            <h3>Total Students</h3>
+            <p id="studentCount">0</p>
+        </div>
+
+        <!-- Search and Filter -->
+        <div class="controls">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search student..."
+            >
+
+            <select id="branchFilter">
+                <option value="all">All Branches</option>
+                <option value="CSE-AI">CSE-AI</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+            </select>
+
+        </div>
+
+        <!-- Student Data -->
+        <div id="studentList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

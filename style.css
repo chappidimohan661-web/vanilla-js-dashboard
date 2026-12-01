@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* Total Students */
+
+.stats-card {
+    background-color: white;
+    width: 230px;
+    padding: 22px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.stats-card h3 {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.stats-card p {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Search and Filter */
+
+.controls {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+#searchInput {
+    flex: 1;
+    padding: 13px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+}
+
+#branchFilter {
+    width: 190px;
+    padding: 13px;
+    font-size: 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: white;
+    outline: none;
+}
+
+/* Student List */
+
+#studentList {
+    display: grid;
+    gap: 15px;
+}
+
+.student-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.student-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.student-card p {
+    color: #64748b;
+    margin-top: 6px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 92%;
+        margin: 30px auto;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    #searchInput {
+        width: 100%;
+    }
+
+    #branchFilter {
+        width: 100%;
+    }
+
+    .stats-card {
+        width: 100%;
+    }
+}
